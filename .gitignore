@@ -1,0 +1,13 @@
+# Arduino / PlatformIO
+.pio/
+.vscode/
+*.hex
+*.bin
+
+# Secrets - JANGAN commit WiFi/MQTT credentials asli
+secrets.h
+config_local.h
+
+# OS
+.DS_Store
+Thumbs.db
